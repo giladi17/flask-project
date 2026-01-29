@@ -1,0 +1,7 @@
+Python
+
+pycache/
+*.py[cod]
+*$py.class
+venv/
+.env
